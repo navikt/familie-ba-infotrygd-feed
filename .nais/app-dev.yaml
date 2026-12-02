@@ -28,8 +28,8 @@ spec:
       - kvPath: /azuread/data/dev/creds/familie-ba-infotrygd-feed
         mountPath: /var/run/secrets/nais.io/azuread
   replicas:
-    min: 1
-    max: 1
+    min: 0
+    max: 0
     cpuThresholdPercentage: 50
   resources:
     limits:
